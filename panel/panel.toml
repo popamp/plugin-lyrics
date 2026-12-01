@@ -1,0 +1,32 @@
+# The cover on top, a line saying where the lyrics came from with a button
+# to search again, and the lyrics under them. No pictures: the player draws
+# it all in the skin's playlist font and colours.
+size = [250, 290]
+resize_step = [25, 29]
+
+[words]
+lines = ["lyrics"]
+texts = ["status"]
+commands = ["reload"]
+
+[[element]]
+type = "cover"
+edges = [4, 4, "end-4", 124]
+
+[[element]]
+type = "text"
+edges = [4, 128, "end-40", 140]
+text = "plugin:status"
+
+[[element]]
+type = "button"
+edges = ["end-38", 128, "end-4", 140]
+label = "Again"
+click = "plugin:reload"
+tip = "Search for the lyrics again"
+
+[[element]]
+type = "lines"
+edges = [4, 144, "end-4", "end-4"]
+lines = "plugin:lyrics"
+align = "center"
