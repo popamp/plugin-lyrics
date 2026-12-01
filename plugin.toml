@@ -14,3 +14,10 @@ title = "Lyrics"
 
 [permissions]
 net = ["lrclib.net", "api.lyrics.ovh"]
+beside = ["lrc"]
+
+[[setting]]
+key = "save"
+label = "Save lyrics beside the track (Song.lrc)"
+type = "bool"
+default = "false"

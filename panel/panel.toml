@@ -1,6 +1,7 @@
-# The cover on top, a line saying where the lyrics came from with a button
-# to search again, and the lyrics under them. No pictures: the player draws
-# it all in the skin's playlist font and colours.
+# The cover on top, a line saying where the lyrics came from with a
+# spinner while it searches and a button to search again, and the lyrics
+# under them. No pictures: the player draws it all in the skin's playlist
+# font and colours.
 size = [250, 290]
 resize_step = [25, 29]
 
@@ -15,8 +16,13 @@ edges = [4, 4, "end-4", 124]
 
 [[element]]
 type = "text"
-edges = [4, 128, "end-40", 140]
+edges = [4, 128, "end-56", 140]
 text = "plugin:status"
+
+# Turns while the plug-in searches.
+[[element]]
+type = "busy"
+edges = ["end-52", 128, "end-40", 140]
 
 [[element]]
 type = "button"
