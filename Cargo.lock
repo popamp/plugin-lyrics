@@ -182,6 +182,7 @@ dependencies = [
 [[package]]
 name = "popamp-plugin-api"
 version = "1.3.0"
+source = "git+https://github.com/popamp/popamp-plugin-api?branch=main#0b2e626294894903b88199733b695349fda29af7"
 dependencies = [
  "serde",
 ]
