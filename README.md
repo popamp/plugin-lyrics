@@ -13,16 +13,32 @@ line is back in sight. When LRCLIB has nothing, it asks
 without lighting. For an internet radio station it searches by what the
 station says it plays, `Artist - Title`.
 
-The line under the cover says where the lyrics came from. Again searches
-once more, after you fixed a track's tags, say.
+The line under the cover says where the lyrics came from; a spinner
+beside it turns while the plug-in searches. When the track changes, the
+last track's lyrics go at once and the panel says Searching… until the
+new ones come. Again searches once more,
+after you fixed a track's tags, say.
+
+## Saving the lyrics
+
+On a slow or metered connection, turn on **Save lyrics beside the
+track** on the plug-in's page in Preferences (it is off at first). The
+lyrics it finds are then written beside the track, `Song.lrc` beside
+`Song.flac`, and read from there the next time: no search at all. The
+file is plain LRC, which other players read too. Lyrics already beside
+a track, saved by another program, say, are read with the setting off as
+well. Again searches the sites past the file, and with the setting on
+writes what it found in its place.
 
 The plug-in only searches and sends the lines. The panel is drawn by
 Popamp in your skin's font and colours, the cover is the one Popamp
 finds for the track (in its tags or its folder), and the lighting is
 done by the player as the track plays, so the plug-in is called once a
 track. It may connect only to `lrclib.net` and `api.lyrics.ovh`, and
-nothing else: it reads no files and runs no programs. Nothing is
-written into your audio files.
+nothing else. Of files it may touch only the `.lrc` beside the track
+that plays, through the player, which allows no other kind of file and
+no other place; it runs no programs. Nothing is written into your audio
+files.
 
 ## Install
 
@@ -35,7 +51,7 @@ git clone https://github.com/popamp/plugin-lyrics ~/.local/share/popamp/plugins/
 
 The folder must be called `lyrics`, the plug-in's id. Then in Popamp:
 Options > Plug-ins…, tick Lyrics, allow its two
-addresses and press OK. It opens from the main menu.
+addresses and the `.lrc` files beside your tracks, and press OK. It opens from the main menu.
 
 To update: `git pull` in that folder.
 
