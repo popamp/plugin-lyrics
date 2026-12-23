@@ -42,7 +42,7 @@ files.
 
 ## Install
 
-You need Popamp 1.4.0 or newer with plug-ins (Popamp Plus). Clone it into
+You need Popamp 1.6.0 or newer with plug-ins (Popamp Plus). Clone it into
 Popamp's plug-ins folder:
 
 ```sh

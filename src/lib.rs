@@ -18,8 +18,8 @@ pub mod search;
 
 use extism_pdk::*;
 use popamp_plugin_api::{
-    Beside, BesideText, BesideWrite, Done, HttpRequest, HttpResponse, Line, NowPlaying, PanelCommand, Publish, SetTimer, Timer,
-    Version, When, TIMER_MIN_MS, VERSION,
+    Beside, BesideText, BesideWrite, Done, HttpRequest, HttpResponse, Line, NowPlaying, PanelCommand, Publish, SetTimer, Timer, Version,
+    When, TIMER_MIN_MS, VERSION,
 };
 use search::{Found, Query, Site};
 use std::collections::BTreeMap;
